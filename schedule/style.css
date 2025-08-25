@@ -1,0 +1,18 @@
+body{
+    display: flex;
+    justify-content: center;
+}
+table{
+    text-align: center;
+    border-collapse: collapse;
+    width: 550px;
+}
+.header{
+    background-color: palegreen;
+}
+.day{
+    background-color: aqua;
+}
+.holiday{
+    color: red;
+}

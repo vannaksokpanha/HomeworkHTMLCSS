@@ -1,0 +1,77 @@
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  height: 100vh;
+  background-color: #e8eaf6;
+  font-family: Arial, sans-serif;
+}
+.all {
+  background-color: #ffffff;
+  border-radius: 15px;
+  padding: 30px 25px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  width: 320px;
+}
+.cheat img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+.name {
+  font-weight: bold;
+  font-size: 18px;
+  margin-top: 15px;
+}
+.username {
+  color: #888;
+  font-size: 14px;
+  margin-top: 8px;
+  margin-bottom: 20px;
+}
+.stats {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  gap: 10px;
+}
+.list {
+  background-color: #f8f8f8;
+  border-radius: 10px;
+  padding: 10px 0;
+  width: 90px;
+  font-size: 14px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+.list h {
+  font-size: 13px;
+  color: #666;
+  display: block;
+  margin-bottom: 4px;
+}
+.list br {
+  display: none;
+}
+.bio {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 20px;
+  padding: 0 10px;
+}
+.socials a {
+  color: #666;
+  margin:10px;
+  font-size: 16px;
+}
+.view {
+  margin-top: 15px;
+  padding: 10px 25px;
+  border: 1px solid #ccc;
+  background: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
